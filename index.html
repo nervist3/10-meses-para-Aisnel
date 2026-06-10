@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base href="./" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="10 meses" />
+  <meta name="theme-color" content="#c9b8e8" />
+  <meta name="description" content="Una historia de 10 meses (y una tapa de Justy)" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>" />
+  <title>10 meses (y una tapa de Justy)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <button id="btn-mute" class="btn-mute" aria-label="Silenciar">🔊</button>
+
+  <div id="hud-cap" class="hud-cap hidden" title="Tapa de Justy (+∞ amor)">🧃∞</div>
+
+  <!-- TITLE -->
+  <section id="screen-title" class="screen active">
+    <div class="title-wrap">
+      <h1 class="game-title">10 meses</h1>
+      <p class="game-subtitle">(y una tapa de Justy)</p>
+      <p class="game-tagline">Una historia que ningún tutorial explicaría</p>
+      <button id="btn-start" class="btn btn-primary">Empezar nuestra historia</button>
+      <button id="btn-reset" class="btn btn-secondary">Reiniciar historia</button>
+    </div>
+    <div class="title-decoration">♥ ♥ ♥</div>
+  </section>
+
+  <!-- INTRO LYRICS -->
+  <section id="screen-intro" class="screen">
+    <div class="intro-wrap">
+      <p id="intro-text" class="intro-text"></p>
+      <p class="intro-hint">Toca para continuar cuando termine…</p>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section id="screen-map" class="screen">
+    <header class="map-header">
+      <h2>Mapa de corazones</h2>
+      <button id="btn-map-back" class="btn btn-small">Inicio</button>
+    </header>
+    <div id="map-hearts" class="map-hearts"></div>
+  </section>
+
+  <!-- LEVEL -->
+  <section id="screen-level" class="screen">
+    <header class="level-header">
+      <h2 id="level-title">Mes 1</h2>
+    </header>
+    <div class="level-stage">
+      <div class="level-bg"></div>
+    </div>
+
+    <div id="dialogue-box" class="dialogue-box hidden">
+      <div class="dialogue-portrait-wrap">
+        <div class="dialogue-portrait sprite-portrait"></div>
+      </div>
+      <div class="dialogue-content">
+        <div class="dialogue-name">···</div>
+        <div class="dialogue-text"></div>
+        <button class="dialogue-continue btn btn-small">Continuar ▶</button>
+      </div>
+    </div>
+
+    <div id="battle-panel" class="battle-panel hidden">
+      <div class="battle-lives-row">
+        <span class="battle-lives-label">Vidas</span>
+        <div class="battle-lives"></div>
+      </div>
+      <div class="battle-enemy-wrap">
+        <div class="battle-sprite sprite-enemy"></div>
+      </div>
+      <div class="battle-enemy-name">Enemigo</div>
+      <div class="battle-bar"><div class="battle-bar-fill"></div></div>
+      <div class="battle-label" id="battle-label">Amor — responde para atacar</div>
+      <p class="battle-question"></p>
+      <div class="battle-options"></div>
+      <div class="battle-message"></div>
+      <div class="battle-gameover hidden">
+        <p>Se acabaron las vidas…</p>
+        <button class="btn battle-retry">Reintentar mes</button>
+      </div>
+    </div>
+
+    <div id="reward-panel" class="reward-panel hidden">
+      <div class="reward-confetti" aria-hidden="true"></div>
+      <div class="reward-frame">
+        <img class="reward-photo" alt="Recuerdo" />
+      </div>
+      <p class="reward-caption"></p>
+      <button class="reward-continue btn">Siguiente mes ♥</button>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section id="screen-finale" class="screen">
+    <div id="finale-hearts" class="finale-hearts"></div>
+    <div id="finale-confetti" class="finale-confetti"></div>
+
+    <div class="finale-portraits">
+      <div id="finale-player-portrait" class="finale-portrait sprite-portrait"></div>
+      <div class="finale-hands">🤝</div>
+      <div id="finale-gf-portrait" class="finale-portrait sprite-portrait"></div>
+    </div>
+
+    <p id="finale-lyrics" class="finale-lyrics"></p>
+
+    <div class="finale-photo-wrap">
+      <img id="finale-photo" class="finale-photo" alt="Nosotros" />
+    </div>
+
+    <div id="finale-letter" class="finale-letter"></div>
+
+    <button id="finale-secret-heart" class="finale-secret-heart" aria-label="Corazón">♥</button>
+    <p id="finale-easter-egg" class="finale-easter-egg hidden"></p>
+
+    <div class="finale-buttons">
+      <button id="finale-btn1" class="btn btn-primary">¿10 meses más?</button>
+      <button id="finale-btn2" class="btn btn-primary hidden">¿Para siempre?</button>
+    </div>
+  </section>
+
+  <audio id="bgm" preload="auto" playsinline></audio>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

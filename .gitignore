@@ -1,0 +1,5 @@
+regalo/
+.DS_Store
+*.zip
+__pycache__/
+.cursor/
